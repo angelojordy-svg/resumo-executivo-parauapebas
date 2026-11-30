@@ -4624,5 +4624,266 @@
   "detalhe": "Receita · R$ 264,86",
   "arquivo": "Resumo Executivo PMP 2026-11-26.html",
   "ancora": "contas-receitas"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "anulacao",
+  "texto": "auxilio alimentacao - contratado empenhos anulado · r$ 92.146,74 · prefeitura",
+  "rotulo": "AUXÍLIO ALIMENTAÇÃO - CONTRATADO",
+  "detalhe": "Empenhos anulado · R$ 92.146,74 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "anulacoes"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "anulacao",
+  "texto": "inss - instituto nacional do seguro social empenhos anulado · r$ 40.296,61 · prefeitura",
+  "rotulo": "INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL",
+  "detalhe": "Empenhos anulado · R$ 40.296,61 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "anulacoes"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "inss - instituto nacional do seguro social empenhado · r$ 53.168,37 · prefeitura",
+  "rotulo": "INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL",
+  "detalhe": "Empenhado · R$ 53.168,37 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "nexthor solucoes e servicos ltda empenhado · r$ 49.150,36 · prefeitura",
+  "rotulo": "NEXTHOR SOLUÇÕES E SERVIÇOS LTDA",
+  "detalhe": "Empenhado · R$ 49.150,36 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "auxilio alimentacao - contratado empenhado · r$ 18.353,26 · prefeitura",
+  "rotulo": "AUXÍLIO ALIMENTAÇÃO - CONTRATADO",
+  "detalhe": "Empenhado · R$ 18.353,26 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "francisco soares da silva empenhado · r$ 7.375,00 · prefeitura",
+  "rotulo": "FRANCISCO SOARES DA SILVA",
+  "detalhe": "Empenhado · R$ 7.375,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "kannanda lima da silva empenhado · r$ 6.884,00 · prefeitura",
+  "rotulo": "KANNANDA LIMA DA SILVA",
+  "detalhe": "Empenhado · R$ 6.884,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "miranda e farias construcoes ltda liquidado · r$ 633.116,80 · camara",
+  "rotulo": "MIRANDA E FARIAS CONSTRUÇÕES LTDA",
+  "detalhe": "Liquidado · R$ 633.116,80 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "maxxcard administradora de cartoes ltda liquidado · r$ 161.467,68 · prefeitura",
+  "rotulo": "MAXXCARD ADMINISTRADORA DE CARTOES LTDA",
+  "detalhe": "Liquidado · R$ 161.467,68 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "k. j. da s. carneiro eireli liquidado · r$ 65.900,00 · camara",
+  "rotulo": "K. J. DA S. CARNEIRO EIRELI",
+  "detalhe": "Liquidado · R$ 65.900,00 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "wc viagens e turismo ltda liquidado · r$ 38.873,17 · camara",
+  "rotulo": "WC VIAGENS E TURISMO LTDA",
+  "detalhe": "Liquidado · R$ 38.873,17 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "credor",
+  "texto": "mash representantes com. e agentes do com de mercadoria ltda liquidado · r$ 17.186,19 · camara",
+  "rotulo": "MASH REPRESENTANTES COM. E AGENTES DO COM DE MERCADORIA LTDA",
+  "detalhe": "Liquidado · R$ 17.186,19 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 1876/2026/semad/dp semad",
+  "rotulo": "PORTARIA 1876/2026/SEMAD/DP",
+  "detalhe": "SEMAD",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 1877/2026/semad/dp semad",
+  "rotulo": "PORTARIA 1877/2026/SEMAD/DP",
+  "detalhe": "SEMAD",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 60 revoga o art. 2º da portaria nº 10, de 16 de marco de 2026, e nomeia servidor para exercer a funcao de gerente do acolhimento pop semas",
+  "rotulo": "PORTARIA 60",
+  "detalhe": "REVOGA O ART. 2º DA PORTARIA Nº 10, DE 16 DE MARÇO DE 2026, E NOMEIA SERVIDOR PARA EXERCER A FUNÇÃO DE GERENTE DO ACOLHIMENTO POP SEMAS",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 027/2026 designacao de fiscal de parceria dados do termo de parceria unidade administrativa secretaria municipal de producao rural entidade conveniada instituto beneficiente eli azevedo e m sempror",
+  "rotulo": "PORTARIA 027/2026",
+  "detalhe": "DESIGNAÇÃO DE FISCAL DE PARCERIA DADOS DO TERMO DE PARCERIA UNIDADE ADMINISTRATIVA SECRETARIA MUNICIPAL DE PRODUÇÃO RURAL ENTIDADE CONVENIADA INSTITUTO BENEFICIENTE ELI AZEVEDO E M SEMPROR",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 539/2026 constitui e designa os integrantes da comissao administrativa de transicao de mandato – catm, no ambito da camara municipal de parauapebas, para o periodo de transicao 2026–2027, e cmp",
+  "rotulo": "PORTARIA 539/2026",
+  "detalhe": "CONSTITUI E DESIGNA OS INTEGRANTES DA COMISSÃO ADMINISTRATIVA DE TRANSIÇÃO DE MANDATO – CATM, NO ÂMBITO DA CÂMARA MUNICIPAL DE PARAUAPEBAS, PARA O PERÍODO DE TRANSIÇÃO 2026–2027, E CMP",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "outro",
+  "texto": "portaria 01 dispoe sobre os prazos e procedimentos para tramitacao dos processos administrativos decorrentes de emendas parlamentares individuais de execucao obrigatoria no exercicio de 2026, sefaz",
+  "rotulo": "PORTARIA 01",
+  "detalhe": "DISPÕE SOBRE OS PRAZOS E PROCEDIMENTOS PARA TRAMITAÇÃO DOS PROCESSOS ADMINISTRATIVOS DECORRENTES DE EMENDAS PARLAMENTARES INDIVIDUAIS DE EXECUÇÃO OBRIGATÓRIA NO EXERCÍCIO DE 2026, SEFAZ",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "folha de pagamento temporarios pago (tesouraria) · r$ 1.490.994,76 · prefeitura",
+  "rotulo": "FOLHA DE PAGAMENTO TEMPORÁRIOS",
+  "detalhe": "Pago (Tesouraria) · R$ 1.490.994,76 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "folha de pagamento de efetivos pago (tesouraria) · r$ 965.777,54 · prefeitura",
+  "rotulo": "FOLHA DE PAGAMENTO DE EFETIVOS",
+  "detalhe": "Pago (Tesouraria) · R$ 965.777,54 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "folha de pagamento - comissionados pago (tesouraria) · r$ 468.032,23 · prefeitura",
+  "rotulo": "FOLHA DE PAGAMENTO - COMISSIONADOS",
+  "detalhe": "Pago (Tesouraria) · R$ 468.032,23 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "a l da silva milhomem comercio som e acessorios ltda pago (tesouraria) · r$ 55.050,00 · prefeitura",
+  "rotulo": "A L DA SILVA MILHOMEM COMERCIO SOM E ACESSORIOS LTDA",
+  "detalhe": "Pago (Tesouraria) · R$ 55.050,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "cooperativa de transportes rodoviario coletivo da palmares pago (tesouraria) · r$ 21.034,00 · prefeitura",
+  "rotulo": "COOPERATIVA DE TRANSPORTES RODOVIARIO COLETIVO DA PALMARES",
+  "detalhe": "Pago (Tesouraria) · R$ 21.034,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "cooperativa dos condutores autonomos de carajas - coopavel pago (tesouraria) · r$ 13.672,10 · prefeitura",
+  "rotulo": "COOPERATIVA DOS CONDUTORES AUTONOMOS DE CARAJAS - COOPAVEL",
+  "detalhe": "Pago (Tesouraria) · R$ 13.672,10 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "rpm solucoes ltda pago (tesouraria) · r$ 12.000,00 · prefeitura",
+  "rotulo": "RPM SOLUÇÕES LTDA",
+  "detalhe": "Pago (Tesouraria) · R$ 12.000,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pagamento",
+  "texto": "nativu s ltda pago (tesouraria) · r$ 7.875,00 · prefeitura",
+  "rotulo": "NATIVU S LTDA",
+  "detalhe": "Pago (Tesouraria) · R$ 7.875,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pessoa",
+  "texto": "juan pablo ferreira nascimento fiscal da parceria e; suplente de parceria · semed · secretaria municipal de educacao representara a secretaria de educacao perante a organizac · portaria 5839/2026",
+  "rotulo": "Juan Pablo Ferreira Nascimento",
+  "detalhe": "Fiscal da parceria e; suplente de parceria · SEMED · Secretaria Municipal de Educação representará a Secretaria de Educação perante a Organizaç · PORTARIA 5839/2026",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-designacao"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pessoa",
+  "texto": "antonio francisco soares furtado fiscal do termo de parceria celebrado com o instituto beneficiente eli; gestor do termo de parceria e; suplente de parceria · secult · secretaria municipal de producao rural representara a secretaria municipal de producao rur · portaria 54/2026",
+  "rotulo": "ANTONIO FRANCISCO SOARES FURTADO",
+  "detalhe": "Fiscal do TERMO DE PARCERIA celebrado com o INSTITUTO BENEFICIENTE ELI; Gestor do Termo de Parceria e; suplente de parceria · SECULT · Secretaria Municipal de Produção Rural representará a Secretaria Municipal de Produção Rur · PORTARIA 54/2026",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-designacao"
+ },
+ {
+  "data": "2026-11-27",
+  "tipo": "pessoa",
+  "texto": "suelen cristina das chagas cruz eliane da silva oliveira; gestora da parceria e; suplente de parceria · semas · secretaria municipal de cultura representara a secretaria municipal de cultura perante a o · portaria 59",
+  "rotulo": "Suelen Cristina das Chagas Cruz",
+  "detalhe": "ELIANE DA SILVA OLIVEIRA; Gestora da parceria e; suplente de parceria · SEMAS · Secretaria Municipal de Cultura representará a Secretaria Municipal de Cultura perante a O · PORTARIA 59",
+  "arquivo": "Resumo Executivo PMP 2026-11-27.html",
+  "ancora": "diario-outro"
  }
 ]
