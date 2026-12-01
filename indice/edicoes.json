@@ -1,6 +1,27 @@
 {
  "edicoes": [
   {
+   "data": "2026-11-30",
+   "data_br": "30/11/2026",
+   "gerado_em": "01/12/2026 09:04",
+   "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+   "destaques": [
+    "Diário Oficial: Nº 1502 (Normal) · Nº 1503 (Extra) — 26 atos (4 licenças-prêmio, 2 exonerados, 1 nomeado / contratado, 1 designação / comissão, 2 revogações / sem efeito, 11 portarias/outros atos) — EDIÇÃO EXTRA (Nº 1503).",
+    "Receitas: R$ 16.287.059,23 (maior: Transf de Rec de Complementação da União ao Fundeb-VAAF - Princ. — R$ 9.470.303,16).",
+    "Empenhado: R$ 4.738,09."
+   ],
+   "metricas": {
+    "receitas": 16287059.23,
+    "empenhado": 4738.09,
+    "liquidado": 801397.75,
+    "pago": 50168.52,
+    "anulacoes": 0.0,
+    "emendas_valor": 0,
+    "emendas_qtd": 0,
+    "diario_atos": 26
+   }
+  },
+  {
    "data": "2026-11-27",
    "data_br": "27/11/2026",
    "gerado_em": "30/11/2026 11:46",

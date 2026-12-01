@@ -4885,5 +4885,410 @@
   "detalhe": "ELIANE DA SILVA OLIVEIRA; Gestora da parceria e; suplente de parceria · SEMAS · Secretaria Municipal de Cultura representará a Secretaria Municipal de Cultura perante a O · PORTARIA 59",
   "arquivo": "Resumo Executivo PMP 2026-11-27.html",
   "ancora": "diario-outro"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "jose da costa filho empenhado · r$ 1.250,00 · prefeitura",
+  "rotulo": "JOSE DA COSTA FILHO",
+  "detalhe": "Empenhado · R$ 1.250,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "tainara soares viana empenhado · r$ 1.205,25 · prefeitura",
+  "rotulo": "TAINARA SOARES VIANA",
+  "detalhe": "Empenhado · R$ 1.205,25 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "associacao brasileira de camaras municipais empenhado · r$ 1.097,00 · camara",
+  "rotulo": "ASSOCIAÇÃO BRASILEIRA DE CAMARAS MUNICIPAIS",
+  "detalhe": "Empenhado · R$ 1.097,00 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "gracilene da silva gusmao empenhado · r$ 800,00 · prefeitura",
+  "rotulo": "GRACILENE DA SILVA GUSMÃO",
+  "detalhe": "Empenhado · R$ 800,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "juliana oliveira rego empenhado · r$ 385,84 · prefeitura",
+  "rotulo": "JULIANA OLIVEIRA REGO",
+  "detalhe": "Empenhado · R$ 385,84 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-empenhado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "pasma engenharia ltda liquidado · r$ 252.594,91 · prefeitura",
+  "rotulo": "PASMA ENGENHARIA LTDA",
+  "detalhe": "Liquidado · R$ 252.594,91 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "associacao de desenvolvimento esportivo, educ. e cultural liquidado · r$ 200.000,00 · prefeitura",
+  "rotulo": "ASSOCIAÇÃO DE DESENVOLVIMENTO ESPORTIVO, EDUC. E CULTURAL",
+  "detalhe": "Liquidado · R$ 200.000,00 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "maxxcard administradora de cartoes ltda liquidado · r$ 192.312,18 · prefeitura",
+  "rotulo": "MAXXCARD ADMINISTRADORA DE CARTOES LTDA",
+  "detalhe": "Liquidado · R$ 192.312,18 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "ebenezer obras e servicos ltda liquidado · r$ 100.914,42 · camara",
+  "rotulo": "EBENEZER OBRAS E SERVIÇOS LTDA",
+  "detalhe": "Liquidado · R$ 100.914,42 · Câmara",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "pasep - programa de formacao de patr. do servidor liquidado · r$ 50.088,12 · prefeitura",
+  "rotulo": "PASEP - PROGRAMA DE FORMAÇÃO DE PATR. DO SERVIDOR",
+  "detalhe": "Liquidado · R$ 50.088,12 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-liquidado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "pasep - programa de formacao de patr. do servidor pago · r$ 50.088,12 · prefeitura",
+  "rotulo": "PASEP - PROGRAMA DE FORMAÇÃO DE PATR. DO SERVIDOR",
+  "detalhe": "Pago · R$ 50.088,12 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-pago"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "credor",
+  "texto": "caixa economica federal pago · r$ 80,40 · prefeitura",
+  "rotulo": "CAIXA ECONÔMICA FEDERAL",
+  "detalhe": "Pago · R$ 80,40 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-pago"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "decreto",
+  "texto": "decreto 1925 homologa o resultado das avaliacoes de desempenho e concede progressao funcional",
+  "rotulo": "DECRETO 1925",
+  "detalhe": "Homologa o resultado das avaliações de desempenho e concede progressão funcional",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-decretos"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "decreto",
+  "texto": "decreto 1926 homologa o resultado das avaliacoes de desempenho e concede progressao funcional",
+  "rotulo": "DECRETO 1926",
+  "detalhe": "Homologa o resultado das avaliações de desempenho e concede progressão funcional",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-decretos"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "decreto",
+  "texto": "decreto 1927 homologa o resultado das avaliacoes de desempenho e concede progressao funcional",
+  "rotulo": "DECRETO 1927",
+  "detalhe": "Homologa o resultado das avaliações de desempenho e concede progressão funcional",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-decretos"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "decreto",
+  "texto": "decreto 1901 regulamenta a lei municipal nº 5.705, de 8 de outubro de 2026, que institui a indenizacao de transporte aos agentes comunitarios de saude e aos agentes de combate as endemias do mu",
+  "rotulo": "DECRETO 1901",
+  "detalhe": "Regulamenta a Lei Municipal nº 5.705, de 8 de outubro de 2026, que institui a indenização de transporte aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias do Mu",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-decretos"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "decreto",
+  "texto": "decreto 1981 institui o grupo de trabalho intersetorial de gestao de residuos solidos - gti-residuos, destinado ao cumprimento da sentenca proferida na acao civil publica nº 0812010-19.2024.8.1",
+  "rotulo": "DECRETO 1981",
+  "detalhe": "Institui o Grupo de Trabalho Intersetorial de Gestão de Resíduos Sólidos - GTI-Resíduos, destinado ao cumprimento da sentença proferida na Ação Civil Pública nº 0812010-19.2024.8.1",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-decretos"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 1878/2026/semad/dp semad",
+  "rotulo": "PORTARIA 1878/2026/SEMAD/DP",
+  "detalhe": "SEMAD",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 1883/2026/semad/dp semad",
+  "rotulo": "PORTARIA 1883/2026/SEMAD/DP",
+  "detalhe": "SEMAD",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0225/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0225/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0226/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0226/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0227/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0227/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0228/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0228/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0229/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0229/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0230/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0230/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0231/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0231/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 0232/2026 dispoe sobre a designacao de gestor e fiscal de contrato, e respectivo suplente, para a gestao e fiscalizacao de contrato de obras, em conformidade com a lei nº 14.133/2021, e da o semob",
+  "rotulo": "PORTARIA 0232/2026",
+  "detalhe": "DISPÕE SOBRE A DESIGNAÇÃO DE GESTOR E FISCAL DE CONTRATO, E RESPECTIVO SUPLENTE, PARA A GESTÃO E FISCALIZAÇÃO DE CONTRATO DE OBRAS, EM CONFORMIDADE COM A LEI Nº 14.133/2021, E DÁ O SEMOB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "outro",
+  "texto": "portaria 244/2026 dispoe sobre a suspensao do beneficio do aluguel social concedido no ambito da politica habitacional municipal e da outras providencias sehab",
+  "rotulo": "PORTARIA 244/2026",
+  "detalhe": "DISPÕE SOBRE A SUSPENSÃO DO BENEFÍCIO DO ALUGUEL SOCIAL CONCEDIDO NO ÂMBITO DA POLÍTICA HABITACIONAL MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS SEHAB",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-outros"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pagamento",
+  "texto": "pasep - programa de formacao de patr. do servidor pago (tesouraria) · r$ 50.088,12 · prefeitura",
+  "rotulo": "PASEP - PROGRAMA DE FORMAÇÃO DE PATR. DO SERVIDOR",
+  "detalhe": "Pago (Tesouraria) · R$ 50.088,12 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pagamento",
+  "texto": "caixa economica federal pago (tesouraria) · r$ 80,40 · prefeitura",
+  "rotulo": "CAIXA ECONÔMICA FEDERAL",
+  "detalhe": "Pago (Tesouraria) · R$ 80,40 · Prefeitura",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "tesouraria"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "anne jacquelinne lobato de amorim assist · semad · portaria 1879/2026/semad/dp",
+  "rotulo": "ANNE JACQUELINNE LOBATO DE AMORIM",
+  "detalhe": "ASSIST · SEMAD · PORTARIA 1879/2026/SEMAD/DP",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-licenca"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "maria sonia batista da silva tec enfermagem · semad · portaria 1880/2026/semad/dp",
+  "rotulo": "MARIA SONIA BATISTA DA SILVA",
+  "detalhe": "TEC ENFERMAGEM · SEMAD · PORTARIA 1880/2026/SEMAD/DP",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-licenca"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "luzia silva coelho tec · semad · portaria 1881/2026/semad/dp",
+  "rotulo": "LUZIA SILVA COELHO",
+  "detalhe": "TEC · SEMAD · PORTARIA 1881/2026/SEMAD/DP",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-licenca"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "cintia karina de oliveira ribeiro auxiliar · semad · portaria 1882/2026/semad/dp",
+  "rotulo": "CINTIA KARINA DE OLIVEIRA RIBEIRO",
+  "detalhe": "AUXILIAR · SEMAD · PORTARIA 1882/2026/SEMAD/DP",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-licenca"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "felicidade de oliveira vasconcelos assessor especial vii · pmp · gabinete do prefeito · decreto 1998",
+  "rotulo": "Felicidade de Oliveira Vasconcelos",
+  "detalhe": "Assessor Especial VII · PMP · Gabinete do Prefeito · DECRETO 1998",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-exonerado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "osmarina sousa do nascimento assessor parlamentar v; provimento comissionado de assessor parlamentar · cmp · gabinete do vereador elias ferreira de almeida filho · portaria 540/2026",
+  "rotulo": "OSMARINA SOUSA DO NASCIMENTO",
+  "detalhe": "Assessor Parlamentar V; provimento comissionado de Assessor Parlamentar · CMP · Gabinete do Vereador Elias Ferreira de Almeida Filho · PORTARIA 540/2026",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-exonerado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "luciano neves andrade assessor especial x · pmp · gabinete do prefeito · decreto 1999",
+  "rotulo": "Luciano Neves Andrade",
+  "detalhe": "Assessor Especial X · PMP · Gabinete do Prefeito · DECRETO 1999",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-nomeado"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "francilma mendes dutra vieira coordenadora da coordenacao de protecao e bem-estar animal no ambito d; coordenadora da coordenacao de protecao · semma · portaria 5866/2026",
+  "rotulo": "FRANCILMA MENDES DUTRA VIEIRA",
+  "detalhe": "Coordenadora da Coordenação de Proteção e Bem-Estar Animal no âmbito d; Coordenadora da Coordenação de Proteção · SEMMA · PORTARIA 5866/2026",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-designacao"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "jose carlos alves da costa assessor especial vii · pmp · gabinete do prefeito · decreto 1997",
+  "rotulo": "José Carlos Alves da Costa",
+  "detalhe": "Assessor Especial VII · PMP · Gabinete do Prefeito · DECRETO 1997",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-revogacao"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "pessoa",
+  "texto": "joao pedro correa pereira gestor da parceria e; suplente de parceria · secult · secretaria municipal de cultura · portaria 086",
+  "rotulo": "Joao Pedro Correa Pereira",
+  "detalhe": "Gestor da parceria e; suplente de parceria · SECULT · Secretaria Municipal de Cultura · PORTARIA 086",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "diario-revogacao"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "rubrica",
+  "texto": "transf de rec de complementacao da uniao ao fundeb-vaaf - princ. receita · r$ 9.470.303,16",
+  "rotulo": "Transf de Rec de Complementação da União ao Fundeb-VAAF - Princ.",
+  "detalhe": "Receita · R$ 9.470.303,16",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-receitas"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "rubrica",
+  "texto": "cota-parte do fpm - cota mensal - principal receita · r$ 4.425.536,15",
+  "rotulo": "Cota-Parte do FPM - Cota Mensal - Principal",
+  "detalhe": "Receita · R$ 4.425.536,15",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-receitas"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "rubrica",
+  "texto": "transferencia de recursos do fundeb - principal receita · r$ 2.647.616,77",
+  "rotulo": "Transferência de Recursos do FUNDEB - Principal",
+  "detalhe": "Receita · R$ 2.647.616,77",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-receitas"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "rubrica",
+  "texto": "transferencia obrigatoria da lei complementar nº176/2020 - princ. receita · r$ 579.231,33",
+  "rotulo": "Transferência Obrigatória da Lei Complementar nº176/2020 - Princ.",
+  "detalhe": "Receita · R$ 579.231,33",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-receitas"
+ },
+ {
+  "data": "2026-11-30",
+  "tipo": "rubrica",
+  "texto": "imposto sobre servicos de qualquer natureza - simples nacional receita · r$ 40.242,60",
+  "rotulo": "Imposto sobre Serviços de Qualquer Natureza - Simples Nacional",
+  "detalhe": "Receita · R$ 40.242,60",
+  "arquivo": "Resumo Executivo PMP 2026-11-30.html",
+  "ancora": "contas-receitas"
  }
 ]
