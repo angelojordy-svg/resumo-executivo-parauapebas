@@ -1,6 +1,27 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-01",
+   "data_br": "01/12/2026",
+   "gerado_em": "02/12/2026 09:01",
+   "arquivo": "Resumo Executivo PMP 2026-12-01.html",
+   "destaques": [
+    "Diário Oficial: Nº 1504 (Normal) · Nº 1505 (Extra) — 13 atos (3 licenças-prêmio, 3 exonerados, 2 nomeados / contratados, 4 portarias/outros atos) — EDIÇÃO EXTRA (Nº 1505).",
+    "Receitas: sem movimento em 01/12/2026; último dia (30/11/2026): R$ 16.495.185,77.",
+    "Empenhado: R$ 363.549,93."
+   ],
+   "metricas": {
+    "receitas": 0.0,
+    "empenhado": 363549.93,
+    "liquidado": 4122670.7,
+    "pago": 1410.5,
+    "anulacoes": 54191.36,
+    "emendas_valor": 199999.1,
+    "emendas_qtd": 1,
+    "diario_atos": 13
+   }
+  },
+  {
    "data": "2026-11-30",
    "data_br": "30/11/2026",
    "gerado_em": "01/12/2026 09:04",
