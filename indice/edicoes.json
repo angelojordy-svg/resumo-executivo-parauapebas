@@ -1,6 +1,27 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-02",
+   "data_br": "02/12/2026",
+   "gerado_em": "03/12/2026 09:01",
+   "arquivo": "Resumo Executivo PMP 2026-12-02.html",
+   "destaques": [
+    "Diário Oficial: Nº 1506 (Normal) — 19 atos (2 licenças-prêmio, 1 atribuição, 6 designações / comissões, 1 destituído, 6 portarias/outros atos).",
+    "Receitas: sem movimento em 02/12/2026; último dia (01/12/2026): R$ 2.858.652,73.",
+    "Empenhado: R$ 27.301,94."
+   ],
+   "metricas": {
+    "receitas": 0.0,
+    "empenhado": 27301.94,
+    "liquidado": 3431886.91,
+    "pago": 8152.5,
+    "anulacoes": 191.0,
+    "emendas_valor": 0,
+    "emendas_qtd": 0,
+    "diario_atos": 19
+   }
+  },
+  {
    "data": "2026-12-01",
    "data_br": "01/12/2026",
    "gerado_em": "02/12/2026 09:01",
