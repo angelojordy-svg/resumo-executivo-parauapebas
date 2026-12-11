@@ -1,6 +1,27 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-10",
+   "data_br": "10/12/2026",
+   "gerado_em": "11/12/2026 09:22",
+   "arquivo": "Resumo Executivo PMP 2026-12-10.html",
+   "destaques": [
+    "Diário Oficial: Nº 1515 (Normal) · Nº 1516 (Extra) — 40 atos (10 licenças-prêmio, 9 exonerados, 10 nomeados / contratados, 1 destituído, 1 lei, 8 portarias/outros atos) — EDIÇÃO EXTRA (Nº 1516).",
+    "Receitas: sem movimento em 10/12/2026; último dia (01/12/2026): R$ 2.858.652,73.",
+    "Empenhado: sem movimento em 10/12/2026."
+   ],
+   "metricas": {
+    "receitas": 0.0,
+    "empenhado": 0.0,
+    "liquidado": 0.0,
+    "pago": 0.0,
+    "anulacoes": 0.0,
+    "emendas_valor": 0,
+    "emendas_qtd": 0,
+    "diario_atos": 40
+   }
+  },
+  {
    "data": "2026-12-09",
    "data_br": "09/12/2026",
    "gerado_em": "10/12/2026 09:01",
